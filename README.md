@@ -725,8 +725,4 @@ MIT License — free to use, modify, and distribute with attribution.
 - **[Streamlit](https://streamlit.io/)** — interactive web UI framework
 - **Wikimedia Foundation** — Tulu Wikipedia dataset (`wikimedia/wikipedia`, split `20231101.tcy`)
 
----
 
-<p align="center">
-  <sub>Built with ❤️ for endangered language preservation · Tulu (ತುಳು) · ISO 639-3: <code>tcy</code></sub>
-</p>
