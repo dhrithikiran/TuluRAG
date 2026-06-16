@@ -1,20 +1,135 @@
-# Python
-__pycache__/
-*.pyc
+# =============================================================================
+# TuluRAG .gitignore
+# =============================================================================
+# Raw source datasets under data/ ARE tracked (passages.jsonl, bible_passages.jsonl,
+# data/raw/wiki/, data/raw/bible/, etc.).
+# Generated indexing artifacts listed below are NOT tracked — rebuild locally with
+# build_full_dataset.py and embed_index.py.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Generated indexing pipeline outputs (DO NOT COMMIT)
+# Reproducible from raw source JSONL via:
+#   python src/build_full_dataset.py
+#   python src/embed_index.py
+# -----------------------------------------------------------------------------
+data/processed/all_passages.jsonl
+data/processed/embeddings.npy
+data/processed/faiss_index.bin
+
+# Future generated vector indexes and embedding arrays
+data/processed/*.index
+data/processed/*.faiss
+data/processed/index/
+data/embeddings/
+*.npy
+
+# -----------------------------------------------------------------------------
+# Secrets and local environment configuration
+# -----------------------------------------------------------------------------
 .env
+.env.local
+.env.*.local
+
+# -----------------------------------------------------------------------------
+# Python virtual environments
+# -----------------------------------------------------------------------------
 venv/
+.venv/
+env/
+ENV/
+path/to/venv/
+
+# -----------------------------------------------------------------------------
+# Python build and bytecode artifacts
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
 *.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Data files
-# ---
-# WARNING: Be careful if you use Git LFS.
-# For now, we will ignore all data directories.
-data/raw/
-data/processed/
-data/final/
+# -----------------------------------------------------------------------------
+# Testing, type checking, and lint caches
+# -----------------------------------------------------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
 
-# IDE
+# -----------------------------------------------------------------------------
+# ML / NLP runtime caches and downloaded model artifacts (local only)
+# Hugging Face and sentence-transformers normally cache under ~/.cache/; these
+# patterns cover any project-local cache directories.
+# -----------------------------------------------------------------------------
+.cache/
+.huggingface/
+transformers_cache/
+models/cache/
+checkpoints/
+
+# -----------------------------------------------------------------------------
+# Streamlit runtime artifacts
+# -----------------------------------------------------------------------------
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# -----------------------------------------------------------------------------
+# IDE and editor files
+# -----------------------------------------------------------------------------
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
 
-.env #create a .env file in the directory with API keys
+# -----------------------------------------------------------------------------
+# OS-generated files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# -----------------------------------------------------------------------------
+# Logs and temporary files
+# -----------------------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+tempCodeRunnerFile.py

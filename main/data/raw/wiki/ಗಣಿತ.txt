@@ -1,0 +1,29 @@
+ಗಣಿತ ಪಂಡ ಲೆಕ್ಕ.  ಪ್ರಮಾಣೊ, ವಿನ್ಯಾಸೊ, ಅವಕಾಸೊ, ಬದಲಾವಣೆ ಇಂಚಿತ್ತಿನ ಪರಿಕಲ್ಪನೆಲೆ ಬಗೆಟ್ ಜ್ಞಾನೊನ್ ಸಂಪೊಲಿಪುನ ಅಧ್ಯಯನೊ ಪ್ರಕಾರೊ ಗಣಿತೊ. ಗಣಿತೊದ ಸರಿಯಾಯಿನ ಅರ್ತೊದ ಬಗೆಟ್ ದಿಂಜ ಬಿನ್ನಾಬಿಪ್ರಾಯೊಲು ಉಂಡು.  ಗಣಿತ 'ವಿಜ್ಞಾನೊದ ಪ್ರಕಾರೊನೆ?', 'ನೈಜತೆನ್  ಪ್ರತಿನಿಧಿಸಬುಂಡೆ?' ಇಂಚಿತ್ತಿ ಕಸ್ಟೊದ ಪ್ರಶ್ನೆಲೆ ಬಗೆಟ್ ಒಮ್ಮೊತೊ ಇದ್ದಿ.
+
+
+== ವಿಭಾಗೊಲು ==
+
+
+=== ಪ್ರಮಾನೊ ===
+
+
+=== ವಿನ್ಯಾಸೊ ===
+
+
+=== ಸ್ಪೇಸ್ ===
+
+
+=== ಬದಲಾವಣೆ ===
+
+
+=== ಆಧಾರೊ ಸೂತ್ರೊಲು ಬುಕ್ಕೊ ತತ್ವೊಲು ===
+
+
+=== Discrete Mathematics ===
+
+
+=== ಉಪಯುಕ್ತೊ ಗಣಿತ ===
+Mathematical physics • Analytical mechanics • Mathematical fluid dynamics • Numerical analysis • Optimization • Probability • ಸಂಖ್ಯಾ ಶಾಸ್ತ್ರ • Mathematical economics • Financial mathematics • Game theory • Mathematical biology • Cryptography • Operations research
+
+
+== ಉಲ್ಲೇಕೊಲು ==
