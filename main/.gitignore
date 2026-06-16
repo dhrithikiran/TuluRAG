@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+*.egg-info/
+
+# Data files
+# ---
+# WARNING: Be careful if you use Git LFS.
+# For now, we will ignore all data directories.
+data/raw/
+data/processed/
+data/final/
+
+# IDE
+.vscode/
+.idea/
+
+.env #create a .env file in the directory with API keys
