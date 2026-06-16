@@ -1,15 +1,16 @@
-# TuluRAG — Retrieval-Augmented Generation for Endangered Language Preservation
+# TuluRAG — Retrieval-Augmented Generation for Tulu Language Preservation
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![RAG](https://img.shields.io/badge/Architecture-RAG-green)](https://github.com/)
-[![FAISS](https://img.shields.io/badge/Vector%20Store-FAISS-orange)](https://github.com/facebookresearch/faiss)
-[![Groq](https://img.shields.io/badge/LLM-Groq%20Llama%203.1-purple)](https://groq.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+A Retrieval-Augmented Generation (RAG) system that answers questions about the **Tulu language and culture** using a curated corpus of Tulu texts, with source citations, cross-encoder reranking, and a Streamlit web interface.
 
-> A production-style **Retrieval-Augmented Generation (RAG)** system that answers questions about the **Tulu language and culture** using a curated corpus of Tulu texts — with **source citations**, **cross-encoder reranking**, and a **Streamlit** web interface.
+> Tulu (`tcy`) is a Dravidian language spoken by ~2 million people in coastal Karnataka, India. It is a low-resource language with very little digital data, so general LLMs often hallucinate facts about it. TuluRAG grounds every answer in real retrieved passages — Wikipedia, Bible translations, news, and folklore — instead of relying on the LLM's own memory.
 
-**Built for:** language preservation · low-resource NLP · grounded Q&A · academic & portfolio projects
+---
+
+## Course Information
+
+This project was built as part of the coursework for the **LLM Applications elective**, 6th Semester.
+
+**Collaborators:** Dhrithi, Diya, Bhanavi, Jo
 
 ---
 

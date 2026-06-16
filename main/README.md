@@ -1,7 +1,3 @@
-# TuluRAG Application
-
-> Full project documentation lives in the **[repository root README](../README.md)**.
-
 ## Quick Start
 
 ```bash
