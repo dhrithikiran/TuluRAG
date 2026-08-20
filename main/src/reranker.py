@@ -8,18 +8,18 @@ except (ImportError, Exception):
 from sentence_transformers import CrossEncoder
 from typing import List, Tuple
 
-CROSS_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
+CROSS_MODEL = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
 
 _CACHED_RERANKER = None
 
 @cache_resource
-def get_reranker_model():
+def get_reranker_model(model_name: str = CROSS_MODEL):
     """
     Loads and caches the cross-encoder model.
     """
     global _CACHED_RERANKER
     if _CACHED_RERANKER is None:
-        _CACHED_RERANKER = CrossEncoder(CROSS_MODEL)
+        _CACHED_RERANKER = CrossEncoder(model_name)
     return _CACHED_RERANKER
 
 def rank(query: str, candidates: List[str]) -> List[Tuple[int, float]]:

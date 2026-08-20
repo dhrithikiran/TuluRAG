@@ -52,3 +52,4 @@ Thumbs.db
 !main/models/tulu_minilm_d/final/*
 !main/results/*.json
 !main/results/*.csv
+main/models/*/final/*.safetensors

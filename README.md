@@ -49,11 +49,16 @@ To quantify this limitation, we evaluate three controlled configurations over a 
 - **Purpose**: Test whether simply using an off-the-shelf multilingual encoder is sufficient for Tulu retrieval.
 - **Finding**: Substantially inadequate (**Recall@1 = 2.22%**, **Recall@5 = 3.33%**, **Recall@10 = 3.33%**, **Recall@20 = 3.33%**, **MRR@10 = 0.0250**). While covering Kannada script characters, general multilingual pretraining lacks exposure to Tulu-specific lexical terms and morphology.
 
-### Experiment D: Tulu Domain-Adapted Encoder (Proposed)
+### Experiment D: Tulu Domain-Adapted Encoder (Primary Dense Contribution)
 - **Base**: `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2`
 - **Supervision**: 687 validated Tulu query-positive-passage pairs.
 - **Objective**: `MultipleNegativesRankingLoss` with in-batch negatives.
 - **Finding**: Experiment D improves Recall@5 from 3.33% to 37.78% (11.3× relative improvement) over the multilingual baseline on the frozen 90-query Tulu benchmark (**Recall@1 = 22.22%**, **Recall@5 = 37.78%**, **Recall@10 = 43.33%**, **Recall@20 = 52.22%**, **MRR@10 = 0.2802**).
+
+### Experiment E: Two-Stage Dense + Multilingual Cross-Encoder (Extension)
+- **First Stage (Dense)**: Top-20 candidates from Experiment D.
+- **Second Stage (Reranker)**: Multilingual Cross-Encoder (`cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`).
+- **Finding**: Re-ranking the 20 dense candidates promotes 44 of the 47 recoverable passages to Rank 1 (**Recall@1 = 48.89%**, **Recall@5 = 52.22%**, **MRR@10 = 0.5056**), reaching the 52.22% candidate ceiling of Stage 1.
 
 ---
 
@@ -74,11 +79,13 @@ flowchart TD
     I --> J[687 Validated Training Pairs]
     
     J --> K[Contrastive Fine-Tuning\nMultipleNegativesRankingLoss, 3 Epochs]
-    K --> L[Experiment D Encoder: tulu_minilm_d/final]
+    K --> L[Experiment D Dense Encoder: tulu_minilm_d/final]
     
     L --> M[Encode 3,292 Passages into FAISS IndexFlatIP]
-    M --> N[Evaluate on 90 Frozen Queries]
-    N --> O[Cross-Experiment Benchmark: A vs B vs D]
+    M --> N[Stage 1 Evaluation: 90 Frozen Queries\nRecall@5: 37.78%, Recall@20: 52.22%]
+    
+    N --> P[Stage 2: Multilingual Cross-Encoder Reranker\nmmarco-mMiniLMv2-L12-H384-v1 on Top-20]
+    P --> Q[Experiment E Evaluation\nRecall@1: 48.89%, Recall@5: 52.22%, MRR@10: 0.5056]
 ```
 
 ### Contrastive Learning Principle
@@ -110,18 +117,18 @@ To ensure scientific validity, strict multi-tiered isolation was verified direct
 
 Evaluated over the identical 3,292-passage corpus and 90 frozen evaluation queries:
 
-| Metric | Experiment A<br>*(Monolingual MiniLM)* | Experiment B<br>*(Multilingual Base)* | **Experiment D**<br>*(Tulu-Adapted MiniLM)* |
-| :--- | :---: | :---: | :---: |
-| **Recall@1** | — | 2.22% (2/90) | **22.22% (20/90)** |
-| **Recall@5** | 1.11% (1/90) | 3.33% (3/90) | **37.78% (34/90)** |
-| **Recall@10** | — | 3.33% (3/90) | **43.33% (39/90)** |
-| **Recall@20** | 3.33% (3/90) | 3.33% (3/90) | **52.22% (47/90)** |
-| **MRR@5** | 0.0056 | 0.0250 | **0.2730** |
-| **MRR@10** | — | 0.0250 | **0.2802** |
-| **MRR@20** | 0.0071 | — | **0.2866** |
-| **Median Latency** | 7.67 ms | 13.47 ms | **13.07 ms** |
+| Metric | Baseline A<br>*(Monolingual MiniLM)* | Baseline B<br>*(Multilingual Base)* | **Experiment D**<br>*(Tulu Dense Retriever)* | **Experiment E**<br>*(Exp D + Multilingual CE)* | *Ablation*<br>*(Exp D + English CE)* |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Recall@1** | — | 2.22% (2/90) | **22.22% (20/90)** | **48.89% (44/90)** | 6.67% (6/90) |
+| **Recall@5** | 1.11% (1/90) | 3.33% (3/90) | **37.78% (34/90)** | **52.22% (47/90)** | 22.22% (20/90) |
+| **Recall@10** | — | 3.33% (3/90) | **43.33% (39/90)** | **52.22% (47/90)** | 32.22% (29/90) |
+| **Recall@20** | 3.33% (3/90) | 3.33% (3/90) | **52.22% (47/90)** | **52.22% (47/90)** | 52.22% (47/90) |
+| **MRR@5** | 0.0056 | 0.0250 | **0.2730** | **0.5056** | 0.1167 |
+| **MRR@10** | — | 0.0250 | **0.2802** | **0.5056** | 0.1293 |
+| **MRR@20** | 0.0071 | — | **0.2866** | **0.5056** | 0.1428 |
+| **Median Latency** | 7.67 ms | 13.47 ms | **13.07 ms** | **733.4 ms** | 391.2 ms |
 
-### Diagnostic Checkpoint Progression
+### Diagnostic Checkpoint Progression (Dense Encoder)
 
 | Checkpoint Stage | Step | Train Loss | Recall@5 | Recall@20 | MRR@10 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -134,9 +141,16 @@ Evaluated over the identical 3,292-passage corpus and 90 frozen evaluation queri
 
 ## 7. Scientific Interpretation
 
-1. **Substantial Alignment Gain**: Recall@5 increases from **3.33%** with the generic multilingual baseline to **37.78%** after domain adaptation (+11.3× relative gain), and Recall@20 reaches **52.22%**.
-2. **Top-1 Precision**: Top-1 retrieval jumps from 2.22% to 22.22% (10× improvement), while MRR@10 improves from 0.0250 to 0.2802.
-3. **Retrieval is Not Solved**: While domain adaptation provides substantial improvement over the evaluated baselines, **more than half of the queries still fail to retrieve the gold passage within the top five**. This demonstrates significant headroom for future exploration.
+1. **Primary Dense Contribution (Experiment D)**:
+   - Experiment D improves Recall@5 from **3.33% to 37.78%** (11.3× relative improvement) over the multilingual baseline, and reaches **52.22% Recall@20** with low latency (~13 ms).
+2. **Two-Stage Reranking Extension (Experiment E)**:
+   - Adding a multilingual cross-encoder reranker (`cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`) to Experiment D's Top-20 candidates increases **Recall@1 to 48.89%** (+2.2× vs dense alone) and **MRR@10 to 0.5056** (+1.8× vs dense alone).
+3. **Candidate Ceiling Effect**:
+   - Experiment E's maximum possible recall is strictly **52.22%**, because cross-encoder reranking operates exclusively on the 20 candidates surfaced by the dense retriever. Within those 47 recoverable queries, the multilingual cross-encoder places 44 of them at Rank 1 and all 47 in the Top 5.
+4. **Language Specificity in Cross-Encoders**:
+   - Evaluating an English-trained cross-encoder (`ms-marco-MiniLM-L-6-v2`) on the same candidate pool degrades Top-1 precision to **6.67%** (MRR@10 drops to 0.1293), proving that cross-encoder models must possess multilingual tokenization and representations to handle Tulu text effectively.
+5. **Efficiency vs. Precision Trade-off**:
+   - Single-stage dense retrieval (Exp D) provides fast, scalable inference (**~13 ms**), whereas two-stage retrieval (Exp E) maximizes precision (**MRR 0.5056**) at the cost of higher latency (**~733 ms**).
 
 ---
 
@@ -227,8 +241,11 @@ python experiments/baselines/experiment_b/experiment_b_multilingual_minilm.py
 # 3. Train Experiment D Encoder (3 epochs, MultipleNegativesRankingLoss)
 python experiments/experiment_d/train_tulu_encoder.py
 
-# 4. Run Full Evaluation & Cross-Experiment Comparison
+# 4. Run Full Evaluation & Cross-Experiment Comparison (A, B, D)
 python experiments/experiment_d/evaluate.py
+
+# 5. Run Two-Stage Dense + Cross-Encoder Evaluation (Experiment E)
+python experiments/experiment_e/evaluate_reranker.py
 ```
 
 ---
