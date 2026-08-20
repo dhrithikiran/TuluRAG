@@ -1,0 +1,27 @@
+{
+  "experiment": "A",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dataset": "eval_questions_tulu.json",
+  "query_prefix": "",
+  "normalize": true,
+  "index_type": "IndexFlatIP",
+  "num_queries": 90,
+  "corpus_size": 3292,
+  "metrics": {
+    "recall_at_5": 0.011111111111111112,
+    "recall_at_20": 0.03333333333333333,
+    "mrr_at_5": 0.005555555555555556,
+    "mrr_at_20": 0.007098765432098765
+  },
+  "retrieval_diagnostic": {
+    "relevant_in_top5": 1,
+    "relevant_in_top20_not_top5": 2,
+    "relevant_not_in_top20": 87,
+    "recall_at_5_pct": 1.1111111111111112,
+    "recall_at_20_pct": 3.3333333333333335
+  },
+  "latency": {
+    "median_ms": 7.667833473533392,
+    "p95_ms": 26.14775814581662
+  }
+}

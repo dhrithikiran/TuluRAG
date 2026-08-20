@@ -1,0 +1,812 @@
+[
+  {
+    "question_id": "q121",
+    "question": "2020 ಬೈರುತ್ ಸ್ಫೋಟೊಡು ಸುಮಾರು ಎಷ್ಟು ಜನ ತಿರ್ಯೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "e88234e7-b2a9-4574-8f31-31ec4ac7568f"
+    ]
+  },
+  {
+    "question_id": "q122",
+    "question": "ಅ ಅಕ್ಷರೊದ ಪಿರಾಕ್ದ ರೂಪೊನು ಎಲ್ಲೆಡ್ ತೂವೊಲಿ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "a1b7d1f3-42b8-460c-a477-99274d1c94d6"
+    ]
+  },
+  {
+    "question_id": "q123",
+    "question": "ತುಳು ಅಕ್ಷರಮಾಲೆಡ್ ಅಂ ಯಾವ ರೀತಿದ ಅಕ್ಷರೊ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "705c05f1-6bd7-4d86-971b-ee6900b1491e"
+    ]
+  },
+  {
+    "question_id": "q124",
+    "question": "ಅಂಕಿತಾ ರೈನಾ ಯಾವ ವರ್ಷೊಡು ಅಗ್ರ 200 ಸಿಂಗಲ್ಸ್ ಶ್ರೇಯಾಂಕೊಡು ಪ್ರವೇಶ ಮಂದೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "65f536b8-b01b-4341-a45a-a509be246aa4"
+    ]
+  },
+  {
+    "question_id": "q125",
+    "question": "ಅಂಕೋಲಾದ ಸಮುದ್ರ ಮಟ್ಟೊಡ್ದು ಸರಾಸರಿ ಎತ್ತರ ಎಷ್ಟು?",
+    "language": "tcy",
+    "category": "History / geography",
+    "relevant_passage_ids": [
+      "e172d8db-80fd-45eb-9ed9-26d759694b59"
+    ]
+  },
+  {
+    "question_id": "q126",
+    "question": "ಅಂಗಡಿ ಗೊಬ್ಬುಡು ದುಡ್ಡುದ ರೂಪೊಡು ದಾದೆನ್ ಗಲಸುವೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "ff3dd595-e420-4f42-b7e7-5786f447d1e6"
+    ]
+  },
+  {
+    "question_id": "q127",
+    "question": "ಅಂಗಾಳಮ್ಮ ದೇವಿನ ಪ್ರಸಿದ್ಧ ದೇವಾಲಯ ಎಲ್ಲೆಡ್ ಉಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "b51cac3b-5c14-4ce6-98e4-d9359b507bb3"
+    ]
+  },
+  {
+    "question_id": "q128",
+    "question": "ಅಂಗಾರ ಎಸ್ ಯಾವ ಪಕ್ಷೊದ ಶಾಸಕೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "9e872719-7766-4fd8-98f8-150a3652806f"
+    ]
+  },
+  {
+    "question_id": "q129",
+    "question": "ಮಂಗಳ ಗ್ರಹೊದ ವಾತಾವರಣೊಡು ಇಂಗಾಲಾಮ್ಲದೊಟ್ಟುಗೆ ಇನ್ನಾವ ಅಂಶ ಉಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "c3fcad8f-a66e-498f-ae04-8d7587f82e09"
+    ]
+  },
+  {
+    "question_id": "q130",
+    "question": "ಅಂಗಿಕಾ ಬಾಸೆಗ್ ಯಾವ ರಾಜ್ಯೊಡು ರಡ್ಡನೇ ರಾಜ್ಯ ಬಾಸೆಯ ಸ್ಥಾನಮಾನ ತಿಕ್ಕ್ಂಡ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "e216c5d3-1ba4-4f30-9ce2-b9ba51cc65ae"
+    ]
+  },
+  {
+    "question_id": "q131",
+    "question": "ಅಜಗಜಾಂತರ ಚಿತ್ರೊನು ನಿರ್ದೇಶಿಸಿನಾರ್ ಯಾರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "e2c30168-019e-44c0-82ab-2850706153f9"
+    ]
+  },
+  {
+    "question_id": "q132",
+    "question": "ಅಂಜನಾ ಸುಖಾನಿ ಯಾವ ದೂರದರ್ಶನ ಜಾಹೀರಾತುಡು ನಟಿಸಾದೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "78cda6ed-68f9-495f-b784-11826b1bd5c4"
+    ]
+  },
+  {
+    "question_id": "q133",
+    "question": "ಅಂಜನಾದ್ರಿ ಬೆಟ್ಟದ ಮಿತ್ತ್ ಉಪ್ಪುನ ದೇವಸ್ಥಾನ ಮುಟ್ಟೆರೆ ಎಷ್ಟು ಮುಟ್ಟುಳು ಉಂಡು?",
+    "language": "tcy",
+    "category": "History / geography",
+    "relevant_passage_ids": [
+      "928e2093-7c55-4636-ab6e-7e3cfab02721"
+    ]
+  },
+  {
+    "question_id": "q134",
+    "question": "ಅಂಜನಿಬಾಯಿ ಮಲ್ಪೇಕರ್ ಗ್ ಸಂಗೀತ ನಾಟಕ ಅಕಾಡೆಮಿ ಫೆಲೋಶಿಪ್ ಪಡೆದಿನ ವರ್ಸೊ ಯಾವುದು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "40e29348-64c2-4fe0-9492-eb91323b3cc3"
+    ]
+  },
+  {
+    "question_id": "q135",
+    "question": "ಅಂಜಲಿ ಭಾಗವತ್ ಅರೆಗ್ ಅರ್ಜುನ ಪ್ರಶಸ್ತಿ ಯಾವ ವರ್ಸೊಡು ಸಿಕ್ಕಿಂಡ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "8f6592be-91cd-4406-9b7a-e096aba676b6"
+    ]
+  },
+  {
+    "question_id": "q136",
+    "question": "ಅಂಜಲ್ ಮೀನ್ ನ್ ಇಂಗ್ಲಿಷ್‌ಡ್ ದಾದ ಪನ್ಪೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "e17076d6-59b4-4c2f-b549-ce739e0a6543"
+    ]
+  },
+  {
+    "question_id": "q137",
+    "question": "ಅಂಜಾ ಪಾರ್ಸನ್ ಯಾವ ವರ್ಸೊದ ಚಳಿಗಾಲದ ಒಲಿಂಪಿಕ್ಸ್‌ಡ್ ಸ್ಲಾಲೊಮ್ ಡ್ ಚಿನ್ನ ಗೆಂದಿಯೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "ed5ca8eb-25b7-4e50-a547-d788f2e5bae9"
+    ]
+  },
+  {
+    "question_id": "q138",
+    "question": "ಅಂಜು ಬಾಬಿ ಜಾರ್ಜ್ ನ ವೈಯಕ್ತಿಕ ಅತ್ಯುತ್ತಮ ಲಾಂಗ್ ಜಂಪ್ ದೂರ ಎಷ್ಟು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "e59f6946-00be-411b-8179-be36cf42972f"
+    ]
+  },
+  {
+    "question_id": "q139",
+    "question": "ಅಂಟಾರ್ಕ್ಟಿಕದ ವಿಸ್ತೀರ್ಣ ಎಷ್ಟು?",
+    "language": "tcy",
+    "category": "History / geography",
+    "relevant_passage_ids": [
+      "7466cbbc-4f5a-4176-96ed-37f49c3f0a75"
+    ]
+  },
+  {
+    "question_id": "q140",
+    "question": "ಅಂಡಾಶಯದ ಅಮಾರಕ ಕಂಡೆಲ್ ಮಲ್ಲೆ ಆದ್ ಚಿಕಿತ್ಸೆ ಬೋಡಾಪುನ ಮಿತಿ ಎಷ್ಟು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "cfa15f81-473d-483d-a449-4522a2343b64"
+    ]
+  },
+  {
+    "question_id": "q141",
+    "question": "ಅಂಡೆದ ಬಾಯಿನ್ ಮುಚ್ಚೆರೆ ಸಾಧ್ಯ ಇದ್ದರೂ ಯಾವುದರ ಬಾಯಿನ್ ಮುಚ್ಚೆರೆ ಬಲ್ಲಿ ಪಂದ್ ಗಾದೆ ಉಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "c37e10ef-4dfd-4a06-98f1-749e046ad6a9"
+    ]
+  },
+  {
+    "question_id": "q142",
+    "question": "ಅಂತರಾ ಬಿಸ್ವಾಸ್ ಗ್ ಮೊನಾಲಿಸಾ ಪಂದ್ ಪುದರ್ ದೀನ ಕಾರಣ ಏನು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "79cd9202-ec03-4ee9-b9fb-eef9e3c6e5e2"
+    ]
+  },
+  {
+    "question_id": "q143",
+    "question": "ಪ್ರಪಂಚದ ಒಟ್ಟು ನೀರ್‌ದ ಸಂಪತ್ತ್ನಡ್ ಅಂತರ್ಜಲದ ಪಾಲ್ ಎಷ್ಟು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "beb5d0cc-99ae-40a3-9ee9-cf559a7ecf8e"
+    ]
+  },
+  {
+    "question_id": "q144",
+    "question": "ಅಂತರ್ಜಾಲೊ ಯಾವ ರೀತಿಯ ನೆಟ್ವರ್ಕ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "adaf1be3-aee1-43b2-9220-a3272ec4670a"
+    ]
+  },
+  {
+    "question_id": "q145",
+    "question": "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಸಾಂಸ್ಕೃತಿಕ ಜಾಂಬೂರಿ 2022 ಯಾವ ದಿನೊಡು ಸುರು ಆಂಡ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "9179cae1-c832-47c7-bfb2-4dad4c06c31a"
+    ]
+  },
+  {
+    "question_id": "q146",
+    "question": "ಅಂಪಾರುಡು ಮುಖ್ಯವಾದ್ ಯಾವ ಬಾಸೆ ಪಾತೆರುವೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "c1ae8f37-1388-47d4-8795-b27a4fbaadef"
+    ]
+  },
+  {
+    "question_id": "q147",
+    "question": "ಅಂಬಡೆದ ವೈಜ್ಞಾನಿಕ ಪುದರ್ ದಾದ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "9e78b3b4-1ed2-4a68-8ab1-0253c5e10b07"
+    ]
+  },
+  {
+    "question_id": "q148",
+    "question": "ಅಂಬಲಪಾಡಿದ ಗ್ರಾಮದೇವತೆ ಯಾರು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "903911e0-71e5-48b5-bd3e-0a874add286d"
+    ]
+  },
+  {
+    "question_id": "q149",
+    "question": "ಕಂದಂಬಿ ಯಾವ ಕೆಲಸೊಗು ಅಪುಜಿ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "79fb4a81-ad29-4812-8c19-9666d06c4b75"
+    ]
+  },
+  {
+    "question_id": "q150",
+    "question": "ಅಂಬಿಕಾ ಅರೆನ ಸುರುತ ಚಲನಚಿತ್ರ ಯಾವುದು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "1c1e8565-491b-4d95-a3b5-72dcd712d0ca"
+    ]
+  },
+  {
+    "question_id": "q151",
+    "question": "ಅಂಬಿಕಾ ಸೋನಿ ಸುರುತ ಬಾರಿ ರಾಜ್ಯಸಭೆಗ್ ಆಯ್ಕೆ ಆಯಿನ ವರ್ಸೊ ಯಾವುದು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "396406c2-3fa1-4ed3-90bb-639977005170"
+    ]
+  },
+  {
+    "question_id": "q152",
+    "question": "ಅಂಬೆ ತನ್ನ ಅವಮಾನೊದ ಬೊಕ್ಕ ಯಾರ ನೆರವು ಕೇನುವಳ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "e23338ad-4261-4175-983e-14d0d7bc20dd"
+    ]
+  },
+  {
+    "question_id": "q153",
+    "question": "ಅಕ್ಕ ಚಿಕ್ಕ ಗೊಬ್ಬುಡು ಗೆಂದುನಾಯೆನ್ ಎಂಚ ಗುರುತಿಸವೆರ್?",
+    "language": "tcy",
+    "category": "Culture / traditions",
+    "relevant_passage_ids": [
+      "9c77a60e-128e-48d9-908f-d0b61650312d"
+    ]
+  },
+  {
+    "question_id": "q154",
+    "question": "ಅಕ್ಕಮಕ್ಕೆನ ಬುಡಾರ ಹೋಟೆಲ್ ಸುಮಾರು ಎಷ್ಟು ವರ್ಷೊದ ಪಿರಾಕ್ದವು?",
+    "language": "tcy",
+    "category": "Culture / traditions",
+    "relevant_passage_ids": [
+      "f01a6804-3856-449d-965f-49f7e5152d82"
+    ]
+  },
+  {
+    "question_id": "q155",
+    "question": "ಅಕ್ಕಮಹಾದೇವಿ ಮಹಿಳಾ ವಿಶ್ವವಿದ್ಯಾನಿಲಯ ಎಲ್ಲೆಡ್ ಸ್ಥಾಪನೆ ಆಂಡ್?",
+    "language": "tcy",
+    "category": "Culture / traditions",
+    "relevant_passage_ids": [
+      "8af278e7-8d6b-477d-8788-1636cb786a73"
+    ]
+  },
+  {
+    "question_id": "q156",
+    "question": "ಅಕ್ಕಮಹಾದೇವಿ ಅರೆನ ಅಂಕಿತ ನಾಮ ದಾದ?",
+    "language": "tcy",
+    "category": "Culture / traditions",
+    "relevant_passage_ids": [
+      "02525b53-7858-4fc1-98bf-c8721dfce4a8"
+    ]
+  },
+  {
+    "question_id": "q157",
+    "question": "ಸತ್ಯನಾಪುರದ ಅಜ್ಜೆರ್ ಬಿರ್ಮಣ್ಣಾಳ್ವೆರೆಗ್ ಸಿರಿ ಎಂಚ ತಿಕ್ಕಲ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "47aeedd5-9c0a-430a-bd05-d27dc615bac2"
+    ]
+  },
+  {
+    "question_id": "q158",
+    "question": "ಅಕ್ರೂರನ ಅಮ್ಮೆ ಯಾರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "14a734b6-a9d1-4e67-8cb9-6be7abf197bf"
+    ]
+  },
+  {
+    "question_id": "q159",
+    "question": "ಅಖಿಲಾಂಡೇಶ್ವರಿ ಪುದರ್‌ದ ಅರ್ಥ ದಾದ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "fd2ef9b2-d0ef-488a-a24e-6dd9c2dc4dbe"
+    ]
+  },
+  {
+    "question_id": "q160",
+    "question": "ಅಗಸೆ ಪೂದ ಸಸ್ಯಶಾಸ್ತ್ರೊ ಪುದರ್ ದಾದ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "569128ab-a07d-4bf7-88eb-0a63385bdc37"
+    ]
+  },
+  {
+    "question_id": "q161",
+    "question": "ಅಗಸ್ಟ್ ಮೆನ್ನರ್ ತುಳು-ಇಂಗ್ಲಿಷ್ ನಿಘಂಟ್ ಪ್ರಕಟಿಸಿನ ವರ್ಸೊ ಯಾವುದು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "f4cb54c3-8c82-46ef-9a83-a272a54610ee"
+    ]
+  },
+  {
+    "question_id": "q162",
+    "question": "ಅಗಸ್ತ್ಯ ಸರೋವರದ ಪೂರ್ವ ದಂಡೆಡ್ ಯಾವ ದೇವಾಲಯ ಉಂಡು?",
+    "language": "tcy",
+    "category": "History / geography",
+    "relevant_passage_ids": [
+      "f49024c9-2dff-4426-98ec-82163b8a3f28"
+    ]
+  },
+  {
+    "question_id": "q163",
+    "question": "ಅಗೆಲ್ ಬಲಸುನಗ ದಾದ ತೆನಸ್‌ಲೆನ್ ಮಲ್ಪುವೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "500fe5af-87f5-48df-ab18-4cf82eda15e2"
+    ]
+  },
+  {
+    "question_id": "q164",
+    "question": "ಅಗೋಳಿ ಮಂಜಣ್ಣ ಯಾವ ಸಾಹಸೊಗು ಪುದರ್ ಪಡೆಯೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "a4961bef-8c4a-40eb-96f1-335e7cf1bc83"
+    ]
+  },
+  {
+    "question_id": "q165",
+    "question": "ಅಚ್ಚಿದ ಮೊಳೆ ಮಲ್ಪೆರೆ ಸುರುಕು ಪ್ರಯೋಗ ಮಲ್ತಿನ ಲೋಹ ಯಾವುದು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "51d0d4c1-db47-435e-a689-2ac91438ee0e"
+    ]
+  },
+  {
+    "question_id": "q166",
+    "question": "ಅಜಕೊಲುನ್ ದಾಯಿಗ್ ಬಳಕೆ ಮಲ್ಪುವೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "4b1f7aeb-c3a4-435d-a959-e31de232b58e"
+    ]
+  },
+  {
+    "question_id": "q167",
+    "question": "ಅಜಮರ ಮಲ್ಪೆರೆ ಹೆಚ್ಚಿನಕುಲು ಯಾವ ಮರನ್ ಬಳಕೆ ಮಲ್ಪುವೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "eb47af7e-799d-453d-8fb7-157fb7dd3b1d"
+    ]
+  },
+  {
+    "question_id": "q168",
+    "question": "ಅಜಿತಾ ಶಾ ಸ್ಥಾಪಿಸಿನ ಸಂಸ್ಥೆ ಯಾವುದು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "40d28c27-bfce-4afa-94fd-d88e04a8199a"
+    ]
+  },
+  {
+    "question_id": "q169",
+    "question": "ಅಜಿತ್ ಕೆಂಭಾವಿ ಯಾವ ಊರುಡು ಪುಟ್ಟಿಯೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "b5060ecf-1ae6-48e3-8e99-a68832411c67"
+    ]
+  },
+  {
+    "question_id": "q170",
+    "question": "ಅಜೆರ್ಬೈಜಾನಿ ಮನಾತ್ ಗುರ್ತನ್ ಯಾವ ವರ್ಸೊಡು ಯೂನಿಕೋಡ್ ಗ್ ಸೇರ್ಪಾಯೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "8f4ea21a-b8db-4124-94cf-31aae30bc48c"
+    ]
+  },
+  {
+    "question_id": "q171",
+    "question": "ಅಜ್ಜನೂರು ಯಾವ ಜಿಲ್ಲೆಡ್ ಉಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "82826a54-09e5-424c-a667-9d3899d702fb"
+    ]
+  },
+  {
+    "question_id": "q172",
+    "question": "ಅಜ್ಜಬಿರುತ್ತ ಬನ್ನೊಲೆಡ್ ಪಿದಯಿದ ಭಾಗೊಡು ಯಾವ ಬಣ್ಣ ತೋಜುಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "fc367e8b-2c4f-43da-affb-98d3f354b8f5"
+    ]
+  },
+  {
+    "question_id": "q173",
+    "question": "ಅಜ್ಜಿ ಗೊಬ್ಬುಡು ಯಾವ ಸ್ಥಿತಿಡ್ ಗಿಡಪುನಯೆ ಸೋತೆಂದು ಪನ್ಪೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "010f03d5-8841-4917-9a94-b8cdcc89255e"
+    ]
+  },
+  {
+    "question_id": "q174",
+    "question": "ತುಳುಭಾಷೆಡ್ ಜನಪದ ಕತೆಕ್ಕ್ ಯಾವ ಪುದರ್ ಉಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "c538240d-249b-4ad7-be8e-46655f9f2833"
+    ]
+  },
+  {
+    "question_id": "q175",
+    "question": "ಅಜ್ಜಿಯಾಟಡ್ ಜೋಕುಲು ಅಜ್ಜಿನ್ ತೋಟೊಗು ಕಡಪುಡಿಯೆರೆ ಏನ್ ಪನ್ಪೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "edd25182-b479-48d0-966d-e7d7060e02f6"
+    ]
+  },
+  {
+    "question_id": "q176",
+    "question": "ಅಜ್ಜಿಯಾಟ (ಪೆಟ್ಟ್ ಗೊಬ್ಬು)ಡ್ ಅಜ್ಜಿ ಜೋಕುಲೆಗ್ ಪೆಟ್ಟ್ ಮಲ್ಪೆರೆ ಯಾವ ಕಾರಣೊಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "df1d54dd-b368-4292-9c07-d86e4d26decb"
+    ]
+  },
+  {
+    "question_id": "q177",
+    "question": "ಅಟಲ್ ಬಿಹಾರಿ ವಾಜಪೇಯಿ ಯಾವ ವರ್ಸೊಡು ಭಾರತ ರತ್ನ ಪಡೆಯೆರ್?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "7cfff2a8-5f1f-4e4c-b2f1-0067358ec159"
+    ]
+  },
+  {
+    "question_id": "q178",
+    "question": "ಅಟಿಲ್ ಮಲ್ಪುನ ಗೊಬ್ಬುಡು ಓಣಸ್ ಮಲ್ಪೊಡ್ ದುಂಬು ಯಾರಿಗ್ ಮಿತ್ತಡ್ ದೀಪುನೆ?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "fec7112b-8f7a-4a4c-984e-9b93ffea78f5"
+    ]
+  },
+  {
+    "question_id": "q179",
+    "question": "ಅಟ್ಟ ಅಡಿಪುನೆ ಪನ್ಪಿನ ಕ್ರಮ ಯಾವ ತಿಂಗೊಳುಡು ನಡಪುಂಡು?",
+    "language": "tcy",
+    "category": "General factual",
+    "relevant_passage_ids": [
+      "1a305244-3bc2-4ff2-9fa8-391a0576e93f"
+    ]
+  },
+  {
+    "question_id": "q180",
+    "question": "ದೇವೆರ್ ಯಾರನ್ ಸಾದಿ ಸಮ ಮಲ್ಪೆರೆ ಕಡಪುಡುವೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "fc802957-4a92-429e-a732-a37fae9987b5"
+    ]
+  },
+  {
+    "question_id": "q181",
+    "question": "ದೂತೆ ಯಾವ ಕೆಲಸ ಮಲ್ಪುವೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "96b4f50c-2d4b-43e8-a5bf-9edd34db8086"
+    ]
+  },
+  {
+    "question_id": "q182",
+    "question": "ಯಾರ ಮಾರ್ಗೊನು ತಯಾರ್ ಮಲ್ಪೆರೆ ಪನ್ಪೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "334f0294-7e95-4874-afe5-464be742cb7f"
+    ]
+  },
+  {
+    "question_id": "q183",
+    "question": "ಆಯ ಸಾದಿನ್ ದಾದ ಮಲ್ಪುಲೆ ಪನ್ಪೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "8bcfb9e8-c8d7-4328-b274-aff40840c4d6"
+    ]
+  },
+  {
+    "question_id": "q184",
+    "question": "ಯೋಹಾನೆ ಎಲ್ಲೆಡ್ ದೀಕ್ಷಾಸ್ನಾನ ಕೊರೊಂದಿತ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "3fb5f5e1-ac48-4c14-a31b-3367d0ecaa0e"
+    ]
+  },
+  {
+    "question_id": "q185",
+    "question": "ಯೋಹಾನೆ ಯಾವ ಪ್ರಾಣಿದ ಕುಜಲ್‌ದ ಪೊದಿಕೆನ್ ಪಾಡೊಂದಿತ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "746a605d-4bd0-4c58-8036-ad1c203b7b14"
+    ]
+  },
+  {
+    "question_id": "q186",
+    "question": "ಯೇಸು ದೀಕ್ಷಾಸ್ನಾನ ಮಲ್ಪಾವೊನಗ ದೇವೆರಾತ್ಮ ಯಾವ ರೂಪೊಡು ಜಪ್ಪುನೆನ್ ಯೋಹಾನೆ ತೂಯೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "b7f0731d-3c70-438e-a455-57e30ac5217b"
+    ]
+  },
+  {
+    "question_id": "q187",
+    "question": "ಯೇಸು ಕಾಡ್‌ಡ್ ಎಷ್ಟು ದಿನ ಶೋಧನೆಗ್ ಒಳಗಾಯೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "77e89694-2958-4b1d-9fb4-faf7398cb340"
+    ]
+  },
+  {
+    "question_id": "q188",
+    "question": "ಯೇಸು ಜನೊಕುಲೆಗ್ ಸಾರಿಯಿನ ಸಂದೇಶೊಡು ದೇವೆರೆ ರಾಜ್ಯ ಎಂಚ ಆದಿಪ್ಪುಂಡು ಅಂದ್‌ದ್ ಪನ್ಪೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "89c72f14-5059-4b49-b00e-bd1f8d90b211"
+    ]
+  },
+  {
+    "question_id": "q189",
+    "question": "ಯೇಸು ಗಲಿಲಾಯ ಕಡಲ್ದ ಬರಿಟ್ ಮೀನ್ ಪತ್ತುನ ಬೆಸ್ತೆರ್ ಯಾರೆನ್ ಲೆಪ್ಪೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "e5ac3f38-7113-428f-bf4f-9d637ec89adb"
+    ]
+  },
+  {
+    "question_id": "q190",
+    "question": "ಯೇಸು ಯಾವ ಮೆಗ್ಯೆರೆನ್ ಓಡೊಡು ಬಲೆ ಸರಿ ಮಲ್ತೊಂದುಪ್ಪುನಗ ತೂದು ಲೆತ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "8d558c98-8e91-4974-b325-5d632c777e63"
+    ]
+  },
+  {
+    "question_id": "q191",
+    "question": "ಯೇಸು ಎಲ್ಲೆಡ್ ಜನೊಕುಲೆಗ್ ಬೋಧನೆ ಮಲ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "333b82a4-bd98-47f3-96b6-ae38b7a4998b"
+    ]
+  },
+  {
+    "question_id": "q192",
+    "question": "ದೆವ್ವ ಪತ್ತ್‌ದಿನಾಯೆ ಯೇಸುನ್ ದಾಯೆಂದ್ ಪನ್ಪೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "652f4b3c-6873-40e7-884f-d1ee03545787"
+    ]
+  },
+  {
+    "question_id": "q193",
+    "question": "ಯೇಸು ದೆವ್ವೊಗು ಮನಿಪಂದೆ ಕುಲ್ಲು ಅಂದ್‌ದ್ ಪನ್ಪುನ ಬೊಕ್ಕ ಇನ್ನಾವ ಆಜ್ಞೆ ಕೊರ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "5d62cc4a-0127-4b1c-b4f5-d14bbe1a3d10"
+    ]
+  },
+  {
+    "question_id": "q194",
+    "question": "ಯೇಸು ದೆವ್ವೊನ್ ಬುಡ್ಪಾಯಿ ಬೊಕ್ಕ ಜನೊಕುಲು ತನ್ಕುಲೆ ಉಲಯಿ ದಾದ ಪಂಡೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "bb6f5b98-3908-48d5-a511-6bae18666bd3"
+    ]
+  },
+  {
+    "question_id": "q195",
+    "question": "ಯೇಸುನ ಸುದ್ಧಿ ಯಾವ ಪ್ರದೇಶೊಡು ಪರಡ್ಂಡ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "96ffced2-0fd0-4369-a0d2-2aae80271fb1"
+    ]
+  },
+  {
+    "question_id": "q196",
+    "question": "ಯೇಸು ಸೀಮೋನನ ಮಾಮಿನ್ ದಾದ ಸೀಕ್‌ಡ್ದ್ ಗುಣ ಮಲ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "29a24134-d331-4509-8c3e-27202539fdd3"
+    ]
+  },
+  {
+    "question_id": "q197",
+    "question": "ಯೇಸು ದೆವ್ವೊಲೆನ್ ಪಾತೆರಿಯೆರೆ ಬುಡಂದಿನ ಕಾರಣ ಏನು?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "d71ef76f-730d-4a64-97b3-5e75f227c2e8"
+    ]
+  },
+  {
+    "question_id": "q198",
+    "question": "ಯೇಸು ಪುಲ್ಯಕಾಂಡೆ ಎಲ್ಲೆಡ್ ಪ್ರಾರ್ಥನೆ ಮಲ್ತೊಂದಿತ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "ebd1869e-414b-479f-8bf4-6bf6e67e357d"
+    ]
+  },
+  {
+    "question_id": "q199",
+    "question": "ಯೇಸು ದಾಯಿಗಾದ್ ಪಿದಾಡ್ದ್ ಬತ್ತೆಂದ್ ಪಂಡೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "d7565eed-e6dc-4e9e-bb0a-0b7067b683f6"
+    ]
+  },
+  {
+    "question_id": "q200",
+    "question": "ಯೇಸು ಗಲಿಲಾಯದ ಸಭಾಮಂದಿರೊಲೆಡ್ ದಾದ ಮಲ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "825b3b5a-71a2-4c9e-b0b8-e2dd66f155c7"
+    ]
+  },
+  {
+    "question_id": "q201",
+    "question": "ಕೊಷ್ಟದಾಯೆ ಯೇಸುನಾಡ ದಾದ ಬೇಡಿಕೆ ಮಲ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "5ee11baa-38d4-4265-904f-39784ee9aa64"
+    ]
+  },
+  {
+    "question_id": "q202",
+    "question": "ಯೇಸು ಕೊಷ್ಟದಾಯನ್ ಗುಣ ಮಲ್ತಿ ಬೊಕ್ಕ ಅಯನ್ ಯಾರ ಬಳಿ ಪೋಪೆರೆ ಪಂಡೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "3b9212ec-7080-4e0d-a333-fba02349378a"
+    ]
+  },
+  {
+    "question_id": "q203",
+    "question": "ಕೊಷ್ಟದಾಯೆ ಗುಣ ಆಯಿ ಬೊಕ್ಕ ಯೇಸುನ ಆಜ್ಞೆನ್ ಮೀರ್ದ್ ದಾದ ಮಲ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "f90d8283-c5ed-4640-8272-e122df53f688"
+    ]
+  },
+  {
+    "question_id": "q204",
+    "question": "ಯೇಸು ಪಕ್ಷವಾತದಾಯನ್ ತೂದು ದಾದ ಪಂಡೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "1b8b6da1-b7d6-4325-8b25-6b2781b301c0"
+    ]
+  },
+  {
+    "question_id": "q205",
+    "question": "ಶಾಸ್ತ್ರಿಲು ಯೇಸು ಪಾಪೊಲೆನ್ ಮಾಪು ಮಲ್ಪುನೆನ್ ದಾಯೆಂದ್ ಪಂಡೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "67d09af2-e5fa-45c6-bc26-a69754824fcb"
+    ]
+  },
+  {
+    "question_id": "q206",
+    "question": "ಯೇಸು ಪಕ್ಷವಾತದಾಯಗ್ 'ಲಕ್ಕ್' ಪನ್ಪುನ ಮೂಲಕ ದಾಯೆನ್ ತೋಜಾಯೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "9e8d550e-3319-4470-a48a-3bd9dee4c29f"
+    ]
+  },
+  {
+    "question_id": "q207",
+    "question": "ಪಕ್ಷವಾತದಾಯೆ ಗುಣ ಆಯಿ ಬೊಕ್ಕ ಜನೊಕುಲು ತನ್ಕುಲೆ ಉಡಲ್‌ಡ್ ದಾದ ಪಂಡೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "89606103-9aea-45b1-8276-e1b28e8b310a"
+    ]
+  },
+  {
+    "question_id": "q208",
+    "question": "ಯೇಸು ಲೇವಿನ್ ಲೆಪ್ಪೆರೆ ದುಂಬು ಆಯೆ ದಾದ ಮಲ್ತೊಂದಿತ್ತೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "9c67b762-1001-44f7-b1ed-d8193ee03265"
+    ]
+  },
+  {
+    "question_id": "q209",
+    "question": "ಯೇಸು ಲೇವಿನ ಇಲ್ಲಡ್ ವಣಸ್ ಮಲ್ಪುನಗ ಅಲ್ಪ ಯಾರೆಲ್ಲಾ ಇತ್ತೆರ್?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "5b6681d9-c8f8-40d9-9440-1977850da31b"
+    ]
+  },
+  {
+    "question_id": "q210",
+    "question": "ಯೇಸು ತಾನ್ ಯಾರನ್ ಲೆಪ್ಪೆರೆ ಬೈದಿನೆಂದ್ ಪನ್ಪೆ?",
+    "language": "tcy",
+    "category": "Religion / Bible",
+    "relevant_passage_ids": [
+      "818b1f65-6500-4177-93fd-c90998923170"
+    ]
+  }
+]

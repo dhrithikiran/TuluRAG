@@ -1,49 +1,66 @@
 # src/embed_index.py
-from sentence_transformers import SentenceTransformer
-import numpy as np
-import faiss
 import json
 import os
+from pathlib import Path
+import faiss
+import numpy as np
+from sentence_transformers import SentenceTransformer
 
-# --- Robust Pathing ---
-SRC_DIR = os.path.dirname(os.path.abspath(__file__))
-ROOT_DIR = os.path.dirname(SRC_DIR)
-DATA_DIR = os.path.join(ROOT_DIR, "data", "processed")
+# --- Path configuration ---
+SRC_DIR = Path(__file__).resolve().parent
+MAIN_DIR = SRC_DIR.parent
 
-DATASET_PATH = os.path.join(DATA_DIR, "all_passages.jsonl")
-EMBEDDINGS_PATH = os.path.join(DATA_DIR, "embeddings.npy")
-INDEX_PATH = os.path.join(DATA_DIR, "faiss_index.bin")
+DATASET_PATH = MAIN_DIR / "data" / "processed" / "all_passages.jsonl"
+MODEL_PATH = MAIN_DIR / "models" / "tulu_minilm_d" / "final"
+FALLBACK_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
-# --- Main Logic ---
-if not os.path.exists(DATASET_PATH):
-    print(f"ERROR: Dataset not found at {DATASET_PATH}")
-    print("Please run 'build_full_dataset.py' first.")
-    exit()
+INDEX_DIR = MAIN_DIR / "indexes" / "experiment_d"
+INDEX_PATH = INDEX_DIR / "faiss_index.bin"
+PASSAGE_IDS_PATH = INDEX_DIR / "passage_ids.json"
 
-# Load model
-model = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
-print("Model loaded.")
 
-# Load dataset
-texts = []
-with open(DATASET_PATH, "r", encoding="utf-8") as f:
-    for line in f:
-        texts.append(json.loads(line)["text"])
+def main():
+    if not DATASET_PATH.exists():
+        print(f"ERROR: Dataset not found at {DATASET_PATH}")
+        return
 
-if not texts:
-    print("ERROR: The dataset file is empty. Cannot build index.")
-    exit()
+    model_target = str(MODEL_PATH) if MODEL_PATH.exists() else FALLBACK_MODEL
+    print(f"Loading retrieval model from: {model_target}")
+    model = SentenceTransformer(model_target)
 
-print(f"Loaded {len(texts)} text chunks.")
+    passages = []
+    with DATASET_PATH.open("r", encoding="utf-8") as f:
+        for line in f:
+            passages.append(json.loads(line))
 
-# Embed
-embeddings = model.encode(texts, batch_size=32, show_progress_bar=True, convert_to_numpy=True)
-np.save(EMBEDDINGS_PATH, embeddings)
-print(f"Embeddings saved to {EMBEDDINGS_PATH}")
+    if not passages:
+        print("ERROR: The dataset file is empty.")
+        return
 
-# Build FAISS index
-index = faiss.IndexFlatL2(embeddings.shape[1])
-# FAISS requires float32
-index.add(embeddings.astype('float32'))
-faiss.write_index(index, INDEX_PATH)
-print(f"FAISS index saved to {INDEX_PATH}")
+    texts = [p["text"] for p in passages]
+    passage_ids = [str(p["id"]) for p in passages]
+    print(f"Loaded {len(texts)} passages.")
+
+    print("Encoding passages with cosine normalization...")
+    embeddings = model.encode(
+        texts,
+        batch_size=64,
+        normalize_embeddings=True,
+        show_progress_bar=True,
+        convert_to_numpy=True
+    ).astype("float32")
+
+    INDEX_DIR.mkdir(parents=True, exist_ok=True)
+    index = faiss.IndexFlatIP(embeddings.shape[1])
+    index.add(embeddings)
+
+    faiss.write_index(index, str(INDEX_PATH))
+    with PASSAGE_IDS_PATH.open("w", encoding="utf-8") as f:
+        json.dump(passage_ids, f, ensure_ascii=False, indent=2)
+
+    print(f"FAISS IndexFlatIP saved to: {INDEX_PATH}")
+    print(f"Passage IDs saved to:        {PASSAGE_IDS_PATH}")
+
+
+if __name__ == "__main__":
+    main()

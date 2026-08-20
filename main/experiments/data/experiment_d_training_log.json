@@ -1,0 +1,17 @@
+{
+  "base_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "warmup_ratio": 0.1,
+  "total_pairs": 687,
+  "training_duration_seconds": 1184.9381435840005,
+  "train_loss": 1.9740590109969631,
+  "final_model_path": "models/tulu_minilm_d/final",
+  "checkpoints": [
+    "models/tulu_minilm_d/checkpoints/checkpoint-epoch-1",
+    "models/tulu_minilm_d/checkpoints/checkpoint-epoch-2",
+    "models/tulu_minilm_d/checkpoints/checkpoint-epoch-3"
+  ]
+}

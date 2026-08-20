@@ -1,0 +1,148 @@
+{
+  "experiment": "D",
+  "title": "Tulu-Adapted Contrastive Fine-Tuning Retrieval Evaluation",
+  "timestamp": "2026-08-20T15:05:26.554315+00:00",
+  "base_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "fine_tuned_model_path": "models/tulu_minilm_d/final",
+  "faiss_index_path": "indexes/experiment_d/faiss_index.bin",
+  "training_configuration": {
+    "training_dataset": "experiments/data/tulu_retrieval_train.jsonl",
+    "num_training_pairs": 687,
+    "unique_safe_passages": 548,
+    "unique_source_documents": 548,
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "warmup_ratio": 0.1,
+    "random_seed": 42,
+    "loss_function": "MultipleNegativesRankingLoss"
+  },
+  "evaluation_dataset": {
+    "file": "evaluation/eval_questions_tulu.json",
+    "num_queries": 90,
+    "corpus_size": 3292,
+    "status": "Frozen Held-Out Test Set (Zero Leakage)"
+  },
+  "metrics_summary": {
+    "experiment_d_final": {
+      "model_label": "Experiment D (Tulu-Adapted MiniLM - Final 3 Epochs)",
+      "num_queries": 90,
+      "corpus_size": 3292,
+      "recall_at_1": 0.2222222222222222,
+      "recall_at_5": 0.37777777777777777,
+      "recall_at_10": 0.43333333333333335,
+      "recall_at_20": 0.5222222222222223,
+      "mrr_at_5": 0.27296296296296296,
+      "mrr_at_10": 0.2802469135802469,
+      "mrr_at_20": 0.28664943081609745,
+      "median_latency_ms": 13.072000499050773,
+      "p95_latency_ms": 26.833170799454816,
+      "corpus_encoding_time_sec": 53.71015954199902,
+      "hits_at_1": 20,
+      "hits_at_5": 34,
+      "hits_at_10": 39,
+      "hits_at_20": 47
+    },
+    "pre_fine_tuning_baseline": {
+      "model_label": "Base paraphrase-multilingual-MiniLM-L12-v2 (Pre-fine-tuning)",
+      "num_queries": 90,
+      "corpus_size": 3292,
+      "recall_at_1": 0.022222222222222223,
+      "recall_at_5": 0.03333333333333333,
+      "recall_at_10": 0.03333333333333333,
+      "recall_at_20": 0.03333333333333333,
+      "mrr_at_5": 0.025,
+      "mrr_at_10": 0.025,
+      "mrr_at_20": 0.025,
+      "median_latency_ms": 13.393416499638988,
+      "p95_latency_ms": 32.5270089991136,
+      "corpus_encoding_time_sec": 32.795616333,
+      "hits_at_1": 2,
+      "hits_at_5": 3,
+      "hits_at_10": 3,
+      "hits_at_20": 3
+    },
+    "diagnostic_per_epoch": {
+      "epoch_1": {
+        "model_label": "Experiment D (Epoch 1 Checkpoint)",
+        "num_queries": 90,
+        "corpus_size": 3292,
+        "recall_at_1": 0.06666666666666667,
+        "recall_at_5": 0.18888888888888888,
+        "recall_at_10": 0.26666666666666666,
+        "recall_at_20": 0.3333333333333333,
+        "mrr_at_5": 0.10722222222222223,
+        "mrr_at_10": 0.11815696649029983,
+        "mrr_at_20": 0.12338969672303006,
+        "median_latency_ms": 18.413728999803425,
+        "p95_latency_ms": 33.674052300830226,
+        "corpus_encoding_time_sec": 68.5731823749993,
+        "hits_at_1": 6,
+        "hits_at_5": 17,
+        "hits_at_10": 24,
+        "hits_at_20": 30
+      },
+      "epoch_2": {
+        "model_label": "Experiment D (Epoch 2 Checkpoint)",
+        "num_queries": 90,
+        "corpus_size": 3292,
+        "recall_at_1": 0.18888888888888888,
+        "recall_at_5": 0.28888888888888886,
+        "recall_at_10": 0.3888888888888889,
+        "recall_at_20": 0.5,
+        "mrr_at_5": 0.22074074074074074,
+        "mrr_at_10": 0.2352469135802469,
+        "mrr_at_20": 0.2430137083323358,
+        "median_latency_ms": 16.95068750086648,
+        "p95_latency_ms": 23.84249580081814,
+        "corpus_encoding_time_sec": 76.49880212500102,
+        "hits_at_1": 17,
+        "hits_at_5": 26,
+        "hits_at_10": 35,
+        "hits_at_20": 45
+      },
+      "epoch_3": {
+        "model_label": "Experiment D (Epoch 3 Checkpoint)",
+        "num_queries": 90,
+        "corpus_size": 3292,
+        "recall_at_1": 0.2222222222222222,
+        "recall_at_5": 0.37777777777777777,
+        "recall_at_10": 0.43333333333333335,
+        "recall_at_20": 0.5222222222222223,
+        "mrr_at_5": 0.27296296296296296,
+        "mrr_at_10": 0.2802469135802469,
+        "mrr_at_20": 0.28664943081609745,
+        "median_latency_ms": 12.41035400016699,
+        "p95_latency_ms": 14.569641699472413,
+        "corpus_encoding_time_sec": 57.67828579200068,
+        "hits_at_1": 20,
+        "hits_at_5": 34,
+        "hits_at_10": 39,
+        "hits_at_20": 47
+      }
+    }
+  },
+  "cross_experiment_comparison": {
+    "Experiment A (all-MiniLM-L6-v2)": {
+      "Recall@5": "1.11%",
+      "Recall@20": "3.33%",
+      "MRR@5": "0.0056",
+      "MRR@20": "0.0071"
+    },
+    "Experiment B (paraphrase-multilingual-MiniLM-L12-v2)": {
+      "Recall@5": "3.33%",
+      "Recall@20": "3.33%",
+      "MRR@5": "0.0250",
+      "MRR@20": "0.0250"
+    },
+    "Experiment D (Tulu-Adapted Multilingual MiniLM)": {
+      "Recall@1": "22.22%",
+      "Recall@5": "37.78%",
+      "Recall@10": "43.33%",
+      "Recall@20": "52.22%",
+      "MRR@5": "0.2730",
+      "MRR@10": "0.2802",
+      "MRR@20": "0.2866"
+    }
+  }
+}

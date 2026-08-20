@@ -1,0 +1,41 @@
+{
+  "dataset_name": "Tulu Retrieval Contrastive Training Dataset (Experiment D)",
+  "generated_timestamp": "2026-08-20T11:03:59.447322+00:00",
+  "total_candidates_generated": 1200,
+  "total_valid_pairs": 687,
+  "total_rejected_pairs": 513,
+  "unique_passages": 548,
+  "unique_source_documents": 548,
+  "average_questions_per_passage": 1.2536496350364963,
+  "domain_distribution": {
+    "Culture & Traditions": {
+      "count": 260,
+      "percentage": "37.8%"
+    },
+    "Geography & Places": {
+      "count": 218,
+      "percentage": "31.7%"
+    },
+    "Biographies / People": {
+      "count": 130,
+      "percentage": "18.9%"
+    },
+    "Nature / Agriculture / Food": {
+      "count": 64,
+      "percentage": "9.3%"
+    },
+    "Language / Literature / General factual": {
+      "count": 15,
+      "percentage": "2.2%"
+    }
+  },
+  "leakage_audit": {
+    "evaluation_query_collisions": 0,
+    "evaluation_passage_collisions": 0,
+    "evaluation_document_collisions": 0,
+    "status": "100% CLEAN — ZERO DATA LEAKAGE"
+  },
+  "output_files": {
+    "jsonl": "experiments/data/tulu_retrieval_train.jsonl"
+  }
+}

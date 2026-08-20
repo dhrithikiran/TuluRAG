@@ -1,3 +1,54 @@
-# Repository root — OS and editor artifacts
+# =============================================================================
+# TuluRAG .gitignore
+# =============================================================================
+
+# Secrets and environment configuration
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Operating System & IDE artifacts
 .DS_Store
 Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+*tempCodeRunnerFile*
+
+# Intermediate training state & checkpoints
+**/optimizer.pt
+**/rng_state.pth
+**/trainer_state.json
+**/scheduler.pt
+**/checkpoint-*/
+**/checkpoints/
+
+# Explicitly keep canonical research artifacts
+!main/data/processed/all_passages.jsonl
+!main/evaluation/eval_questions_tulu.json
+!main/experiments/data/tulu_retrieval_train.jsonl
+!main/experiments/data/tulu_retrieval_train_summary.json
+!main/experiments/data/experiment_d_training_log.json
+!main/indexes/experiment_d/*
+!main/models/tulu_minilm_d/final/*
+!main/results/*.json
+!main/results/*.csv

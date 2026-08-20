@@ -1,19 +1,26 @@
-# src/reranker.py
-import streamlit as st
+try:
+    import streamlit as st
+    cache_resource = st.cache_resource
+except (ImportError, Exception):
+    def cache_resource(fn):
+        return fn
+
 from sentence_transformers import CrossEncoder
 from typing import List, Tuple
 
 CROSS_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
 
-@st.cache_resource
+_CACHED_RERANKER = None
+
+@cache_resource
 def get_reranker_model():
     """
     Loads and caches the cross-encoder model.
     """
-    print("--- Loading reranker model ---")
-    model = CrossEncoder(CROSS_MODEL)
-    print("--- Reranker model loaded successfully ---")
-    return model
+    global _CACHED_RERANKER
+    if _CACHED_RERANKER is None:
+        _CACHED_RERANKER = CrossEncoder(CROSS_MODEL)
+    return _CACHED_RERANKER
 
 def rank(query: str, candidates: List[str]) -> List[Tuple[int, float]]:
     """
@@ -28,3 +35,6 @@ def rank(query: str, candidates: List[str]) -> List[Tuple[int, float]]:
     indexed = list(enumerate(scores))
     indexed.sort(key=lambda x: x[1], reverse=True)
     return indexed
+
+# Alias for API consistency
+rerank = rank

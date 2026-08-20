@@ -1,17 +1,16 @@
 # src/pipeline.py
-
 import sys
-import os
-from groq import Groq
+from pathlib import Path
 from typing import List, Dict
 
-# Add the root directory to the Python path
-ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.append(ROOT_DIR)
+# Add the main directory to the Python path
+ROOT_DIR = Path(__file__).resolve().parents[1]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 
 from src.retriever import retrieve
 from src.reranker import rank
-from src.generator import generate_openai
+from src.generator import generate_openai, get_groq_client
 from src.prompts import EN_PROMPT, TULU_PROMPT
 from src.utils import clean_text
 
@@ -27,20 +26,17 @@ def format_passages_for_prompt(passages: List[str]) -> str:
 
 def classify_query(query: str) -> str:
     """Classifies the query as 'factual' or 'conversational'."""
-    client = Groq()
-    
-    # A simple and effective prompt for classification
-    classification_prompt = f"""
-    Classify the following user query as either 'factual' or 'conversational'.
-    - 'factual' means the user is asking for information that can be looked up.
-    - 'conversational' means the user is making small talk, greeting, or asking about the AI itself.
-
-    Query: "{query}"
-
-    Classification:
-    """
-    
     try:
+        client = get_groq_client()
+        classification_prompt = f"""
+        Classify the following user query as either 'factual' or 'conversational'.
+        - 'factual' means the user is asking for information that can be looked up.
+        - 'conversational' means the user is making small talk, greeting, or asking about the AI itself.
+
+        Query: "{query}"
+
+        Classification:
+        """
         response = client.chat.completions.create(
             model="llama-3.1-8b-instant",
             messages=[{"role": "user", "content": classification_prompt}],
@@ -62,29 +58,35 @@ def run_rag_pipeline(
     reranker_top_k: int = 3
 ) -> Dict:
     """
-    Executes the full RAG pipeline, now with query classification.
+    Orchestrates the entire RAG workflow:
+    1. Cleans the query.
+    2. Classifies the query intent.
+    3. Handles conversational vs factual queries.
+    4. Retrieves, reranks, formats, and generates an answer.
     """
     cleaned_query = clean_text(query)
-
-    query_type = "factual"
-    # query_type = classify_query(cleaned_query)
     
-    if query_type == "conversational":
-        print("--- Query classified as conversational. Bypassing RAG. ---")
-        client = Groq()
-        # Send the query directly to the LLM for a chat response
-        response = client.chat.completions.create(
-            model="llama-3.1-8b-instant",
-            messages=[{"role": "user", "content": cleaned_query}]
-        )
-        answer = response.choices[0].message.content.strip()
-        return {"answer": answer, "sources": ["This was a conversational query."]}
-
-    print("--- Query classified as factual. Running full RAG pipeline. ---")
+    intent = classify_query(cleaned_query)
     
-    # 1. Retrieve
+    if intent == "conversational":
+        try:
+            client = get_groq_client()
+            response = client.chat.completions.create(
+                model="llama-3.1-8b-instant",
+                messages=[
+                    {"role": "system", "content": "You are a helpful AI assistant for the Tulu language. Respond conversationally and politely."},
+                    {"role": "user", "content": cleaned_query}
+                ],
+                temperature=0.7,
+                max_tokens=150
+            )
+            answer = response.choices[0].message.content.strip()
+            return {"answer": answer, "sources": ["This was a conversational query."]}
+        except Exception:
+            pass
+
+    # Factual search / RAG pipeline
     retrieved_results = retrieve(cleaned_query, top_k=retriever_top_k)
-    # ... (the rest of the function remains exactly the same)
     if not retrieved_results:
         return {"answer": "Could not find any relevant passages.", "sources": []}
     
@@ -106,9 +108,12 @@ def run_rag_pipeline(
         prompt = EN_PROMPT.format(question=cleaned_query, passages=formatted_passages_str)
         
     # 4. Generate
-    answer = generate_openai(prompt) # This function name is fine, it just calls the Groq model now
+    answer = generate_openai(prompt)
 
     return {
         "answer": answer,
         "sources": final_passages
     }
+
+# Alias for API consistency
+answer_query = run_rag_pipeline

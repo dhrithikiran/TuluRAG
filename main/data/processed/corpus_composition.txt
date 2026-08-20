@@ -1,0 +1,21 @@
+CORPUS COMPOSITION
+==================================================
+
+Wikipedia
+  Passages: 3063
+  Sources:  3063
+  Share:    93.0%
+
+Bible / Religion
+  Passages: 221
+  Sources:  8
+  Share:    6.7%
+
+News
+  Passages: 8
+  Sources:  8
+  Share:    0.2%
+
+==================================================
+Total passages: 3292
+Total unique sources: 0

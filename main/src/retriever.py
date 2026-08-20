@@ -1,45 +1,65 @@
 # src/retriever.py
 import json
 import os
+from pathlib import Path
+from typing import List, Tuple, Dict, Any
 import faiss
-import streamlit as st
+import numpy as np
 from sentence_transformers import SentenceTransformer
-from typing import List, Tuple
 
-# Use robust paths
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-INDEX_PATH = os.path.join(ROOT, "data/processed/faiss_index.bin")
-DATA_PATH = os.path.join(ROOT, "data/processed/all_passages.jsonl")
+# Path configuration
+SRC_DIR = Path(__file__).resolve().parent
+MAIN_DIR = SRC_DIR.parent
 
-EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+MODEL_PATH = MAIN_DIR / "models" / "tulu_minilm_d" / "final"
+FALLBACK_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
-@st.cache_resource
+INDEX_PATH = MAIN_DIR / "indexes" / "experiment_d" / "faiss_index.bin"
+PASSAGE_IDS_PATH = MAIN_DIR / "indexes" / "experiment_d" / "passage_ids.json"
+DATA_PATH = MAIN_DIR / "data" / "processed" / "all_passages.jsonl"
+
+_CACHE = {}
+
+
 def load_retriever_components():
     """
-    Loads all necessary components for retrieval.
-    Using st.cache_resource ensures this runs only once.
+    Loads and caches retriever model, FAISS index, and corpus passages.
     """
-    print("--- Loading retriever model, index, and data ---")
-    model = SentenceTransformer(EMBED_MODEL)
-    index = faiss.read_index(INDEX_PATH)
-    texts = []
-    with open(DATA_PATH, "r", encoding="utf-8") as f:
+    if "model" in _CACHE:
+        return _CACHE["model"], _CACHE["index"], _CACHE["passages"]
+
+    model_target = str(MODEL_PATH) if MODEL_PATH.exists() else FALLBACK_MODEL
+    print(f"Loading Tulu retrieval model from: {model_target}")
+    model = SentenceTransformer(model_target)
+
+    if not INDEX_PATH.exists():
+        raise FileNotFoundError(f"FAISS index not found at {INDEX_PATH}")
+    index = faiss.read_index(str(INDEX_PATH))
+
+    passages = []
+    with DATA_PATH.open("r", encoding="utf-8") as f:
         for line in f:
-            texts.append(json.loads(line)["text"])
-    print("--- Retriever components loaded successfully ---")
-    return model, index, texts
+            passages.append(json.loads(line))
+
+    _CACHE["model"] = model
+    _CACHE["index"] = index
+    _CACHE["passages"] = passages
+    return model, index, passages
+
 
 def retrieve(query: str, top_k: int = 10) -> List[Tuple[int, float, str]]:
     """
-    Returns list of (idx, score, passage_text) sorted by score.
+    Retrieves top_k relevant passages for a query.
+    Returns list of (passage_idx, similarity_score, passage_text).
     """
-    model, index, texts = load_retriever_components() # This will be instant after the first run
+    model, index, passages = load_retriever_components()
     
-    q_vec = model.encode([query], convert_to_numpy=True)
-    D, I = index.search(q_vec.astype('float32'), top_k)
+    q_vec = model.encode([query], normalize_embeddings=True, convert_to_numpy=True).astype("float32")
+    scores, indices = index.search(q_vec, top_k)
     
     results = []
-    for dist, idx in zip(D[0], I[0]):
-        if idx < 0: continue
-        results.append((int(idx), float(dist), texts[idx]))
+    for score, idx in zip(scores[0], indices[0]):
+        if idx < 0 or idx >= len(passages):
+            continue
+        results.append((int(idx), float(score), passages[idx]["text"]))
     return results

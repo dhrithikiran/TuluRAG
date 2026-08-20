@@ -1,0 +1,8 @@
+Model / Experiment,Recall@1,Recall@5,Recall@10,Recall@20,MRR@5,MRR@10,MRR@20,Median Latency (ms)
+Experiment A (all-MiniLM-L6-v2),-,1.11%,-,3.33%,0.0056,-,0.0071,7.67
+Experiment B (paraphrase-multilingual-MiniLM-L12-v2),-,3.33%,-,3.33%,0.0250,-,0.0250,13.47
+Pre-fine-tuning MiniLM Baseline,2.22%,3.33%,3.33%,3.33%,0.0250,0.0250,0.0250,13.39
+Experiment D (epoch_1),6.67%,18.89%,26.67%,33.33%,0.1072,0.1182,0.1234,18.41
+Experiment D (epoch_2),18.89%,28.89%,38.89%,50.00%,0.2207,0.2352,0.2430,16.95
+Experiment D (epoch_3),22.22%,37.78%,43.33%,52.22%,0.2730,0.2802,0.2866,12.41
+Experiment D (Final 3 Epochs),22.22%,37.78%,43.33%,52.22%,0.2730,0.2802,0.2866,13.07
